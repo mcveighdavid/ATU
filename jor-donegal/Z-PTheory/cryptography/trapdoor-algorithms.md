@@ -1,0 +1,3 @@
+# Trapdoor algorithms
+
+Some algorithms let us mangle information in such a way that it the plain text cannot be recreated, and the key cannot be derived from the cipher text. Think about putting soft berries in a blender, once you switch on the blender, you are having a smoothie and no wishful thinking will recreate the berries; it’s a one-way process. One of the problems we have with algorithms is that we cannot prove that they cannot be revered (note the double negative!). All we can say is that cryptographers have tried and there appears to be on way to reverse the algorithm. Much of cryptography is based on being able to encode plaintext easily but not being able to reverse the process without having a key.

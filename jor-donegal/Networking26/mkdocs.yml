@@ -1,0 +1,22 @@
+site_name: Networking
+site_url: https://jor-donegal.github.io/Networking26/
+theme:
+  logo: images/Network.jpg
+  name: readthedocs
+  palette:
+    scheme: default
+    primary: yellow
+    accent: deep purple
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - admonition
+  - pymdownx.details
+
+copyright: Copyright © 2026, John O'Raw
